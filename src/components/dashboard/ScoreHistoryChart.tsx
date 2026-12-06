@@ -11,7 +11,7 @@ export default function ScoreHistoryChart({ data }: { data: Point[] }) {
   return (
     <div className="w-full">
       <h3 className="mb-2 text-center text-sm font-semibold text-gray-700">
-        Puntaje de la evaluación de reforzamiento
+        Puntaje de la evaluación
       </h3>
       <div className="h-64">
         <ResponsiveContainer width="100%" height="100%">

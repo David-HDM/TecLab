@@ -72,7 +72,7 @@ export default function PracticeShell({ practice, lab, theme, topology, badge }:
           <div className={`${CARD} shrink-0 p-4`}>
             <div className="mb-3 flex items-center justify-between gap-2">
               <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-400">
-                Topología Física & Enlace Lógico
+                Topología
               </h3>
               {badge}
             </div>
@@ -125,7 +125,7 @@ export default function PracticeShell({ practice, lab, theme, topology, badge }:
               to={`/evaluacion/${practice.id}`}
               className={`block w-full rounded-lg py-2 text-center font-bold text-white transition-colors ${accent.button}`}
             >
-              Ir a la evaluación de reforzamiento →
+              Ir a la evaluación →
             </Link>
           </div>
         </section>

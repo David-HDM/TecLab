@@ -203,7 +203,7 @@ export default function Dashboard() {
   return (
     <PageContainer>
       <h1 className="text-2xl font-bold text-blue-900">Hola, {user?.nombre}</h1>
-      <p className="mt-1 text-gray-600">Aquí tienes un resumen de tu progreso guardado.</p>
+      <p className="mt-1 text-gray-600">Aquí tienes un resumen de tu progreso.</p>
 
       <DesplegableFiltro
         id="laboratorio"
@@ -222,7 +222,7 @@ export default function Dashboard() {
 
       {!labId ? (
         <div className="flex min-h-[400px] items-center justify-center">
-          <h2 className="text-center">Selecciona un laboratorio iniciado para consultar tus estadísticas.</h2>
+          <h2 className="text-center">Selecciona un laboratorio para consultar tus estadísticas.</h2>
         </div>
       ) : (
         <>

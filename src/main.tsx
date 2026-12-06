@@ -5,6 +5,8 @@ import App from "./App";
 import "./index.css";
 import { initAuth } from "./store/authStore";
 
+//npx supabase secrets set "ALLOWED_ORIGINS=""
+
 // Restaura la sesión antes de montar la aplicación React.
 initAuth();
 
