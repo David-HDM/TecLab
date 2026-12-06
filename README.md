@@ -25,7 +25,6 @@ TecLab es una plataforma web de laboratorios virtuales para el aprendizaje guiad
 | Interfaz | React 19, TypeScript y Vite |
 | Estilos | Tailwind CSS 4 |
 | Navegación | React Router |
-| Estado local | Zustand |
 | Autenticación | Supabase Auth |
 | API de la aplicación | Node.js, Express y PostgreSQL (`pg`) |
 | Gráficas | Recharts |
